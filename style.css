@@ -66,3 +66,104 @@ h1 span, h2 span {
   background: #367cff;
   border-radius: 20px;
 }
+
+/* ===== ELECTRIC BLUE PREMIUM THEME ===== */
+
+body {
+  background: #080b12 !important;
+  color: #f5f7ff;
+}
+
+.site-header {
+  background: #080b12ed;
+}
+
+.brand-mark {
+  background: linear-gradient(135deg,#168cff,#1746e8);
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #4b9cff;
+}
+
+.hero {
+  background: radial-gradient(
+    ellipse at 75% 55%,
+    #1264c044,
+    transparent 55%
+  );
+}
+
+.eyebrow {
+  color: #4b9cff;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.about-copy h2 span,
+.skills h2 span,
+.contact h2 span {
+  color: #398cff;
+}
+
+.hero h2 i {
+  color: #4b9cff;
+}
+
+.intro {
+  border-color: #398cff;
+}
+
+.primary {
+  background: linear-gradient(110deg,#168cff,#2455ed);
+  color: white;
+}
+
+.purple-frame {
+  border-color: #398cff;
+  box-shadow: 0 0 35px #398cff55;
+}
+
+.vertical-note {
+  color: #8fc5ff;
+}
+
+.image-placeholder {
+  color: #4b9cff;
+}
+
+.service-card b {
+  color: #4b9cff;
+}
+
+.filter.active,
+.filter:hover {
+  background: #176ce5;
+  border-color: #176ce5;
+}
+
+.skill-list span {
+  background: #101b2d;
+}
+
+.contact {
+  background: radial-gradient(
+    ellipse at 20% 60%,
+    #1264c033,
+    transparent 45%
+  );
+}
+
+.contact-link {
+  color: #4b9cff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #398cff;
+}
+
+::selection {
+  background: #398cff;
+  color: white;
+}
