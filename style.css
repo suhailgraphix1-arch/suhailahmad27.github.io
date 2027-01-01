@@ -423,5 +423,39 @@ body::after {
 .btn:hover::after {
   left: 150%;
 }
+/* ===== ANIMATED BACKGROUND GLOW ===== */
+
+body {
+  position: relative;
+  isolation: isolate;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  top: 15%;
+  left: -200px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(0, 110, 255, 0.12),
+    transparent 70%
+  );
+  filter: blur(40px);
+  pointer-events: none;
+  z-index: -1;
+  animation: backgroundFloat 12s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundFloat {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(250px, 180px);
+  }
+}
 
 
