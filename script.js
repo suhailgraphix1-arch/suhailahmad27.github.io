@@ -41,3 +41,29 @@ if (cinematicIntro) {
 
   }, 3200);
 }
+/* ===== SCROLL & NAVIGATION REVEAL ===== */
+
+const motionElements = document.querySelectorAll(
+  '.about, .services, .work, .skills, .contact, .section-heading, .service-card, .project-card'
+);
+
+motionElements.forEach(el => {
+  el.classList.add('scroll-motion');
+});
+
+const motionObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show-motion');
+    } else {
+      entry.target.classList.remove('show-motion');
+    }
+  });
+}, {
+  threshold: 0.12
+});
+
+motionElements.forEach(el => {
+  motionObserver.observe(el);
+});
+
