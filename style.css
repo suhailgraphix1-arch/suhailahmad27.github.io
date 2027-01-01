@@ -456,6 +456,7 @@ body::before {
   to {
     transform: translate(250px, 180px);
   }
+  }
 /* ===== PREMIUM PROFILE IMAGE HOVER ===== */
 
 .hero-visual img {
