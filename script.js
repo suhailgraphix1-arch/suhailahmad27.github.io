@@ -119,4 +119,36 @@ const skillObserver = new IntersectionObserver(entries => {
 skillItems.forEach(item => {
   skillObserver.observe(item);
 });
+/* ===== ACTIVE NAVIGATION ON SCROLL ===== */
 
+const sections = document.querySelectorAll(
+  'main section[id]'
+);
+
+const navLinks = document.querySelectorAll(
+  '.nav a[href^="#"]'
+);
+
+const navObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+      });
+
+      const activeLink = document.querySelector(
+        `.nav a[href="#${entry.target.id}"]`
+      );
+
+      if (activeLink) {
+        activeLink.classList.add('active');
+      }
+    }
+  });
+}, {
+  rootMargin: '-35% 0px -55% 0px'
+});
+
+sections.forEach(section => {
+  navObserver.observe(section);
+});
