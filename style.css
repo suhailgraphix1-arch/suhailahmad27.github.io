@@ -456,6 +456,15 @@ body::before {
   to {
     transform: translate(250px, 180px);
   }
+/* ===== PREMIUM PROFILE IMAGE HOVER ===== */
+
+.hero-visual img {
+  transition: transform .6s ease, filter .6s ease;
+}
+
+.hero-visual img:hover {
+  transform: scale(1.04);
+  filter: drop-shadow(0 0 25px rgba(0, 119, 255, .35));
 }
 
 
