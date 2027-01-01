@@ -100,4 +100,23 @@ document.querySelectorAll('.project-card').forEach(card => {
   });
 
 });
+/* ===== SKILL BAR SCROLL ANIMATION ===== */
+
+const skillItems = document.querySelectorAll('.skill-item');
+
+const skillObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show-skill');
+    } else {
+      entry.target.classList.remove('show-skill');
+    }
+  });
+}, {
+  threshold: 0.5
+});
+
+skillItems.forEach(item => {
+  skillObserver.observe(item);
+});
 
