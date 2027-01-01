@@ -67,3 +67,16 @@ motionElements.forEach(el => {
   motionObserver.observe(el);
 });
 
+/* ===== ELECTRIC BLUE MOUSE GLOW ===== */
+
+document.addEventListener('mousemove', (e) => {
+  document.documentElement.style.setProperty(
+    '--mouse-x', e.clientX + 'px'
+  );
+
+  document.documentElement.style.setProperty(
+    '--mouse-y', e.clientY + 'px'
+  );
+});
+
+
