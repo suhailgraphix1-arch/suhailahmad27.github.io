@@ -23,3 +23,21 @@ document.getElementById('contactForm').addEventListener('submit', event => {
   const body = encodeURIComponent('Name: ' + data.get('name') + '\nEmail: ' + data.get('email') + '\n\n' + data.get('message'));
   window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
 });
+
+/* ===== CINEMATIC INTRO CONTROL ===== */
+
+const cinematicIntro = document.getElementById("cinematicIntro");
+
+if (cinematicIntro) {
+  document.body.style.overflow = "hidden";
+
+  setTimeout(() => {
+    cinematicIntro.classList.add("hide-intro");
+    document.body.style.overflow = "";
+
+    setTimeout(() => {
+      cinematicIntro.remove();
+    }, 850);
+
+  }, 3200);
+}
